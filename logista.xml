@@ -7,7 +7,7 @@
     <language>es-es</language>
     <ttl>60</ttl>
     <ns0:link href="https://raw.githubusercontent.com/plis2100/rss-logista/main/logista.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 11:32:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:26:31 +0000</lastBuildDate>
     <item>
       <title>Logista colabora un año más con CaixaBank y Save the Children en iniciativas solidarias de Navidad</title>
       <link>https://www.logista.com/es/home/media/press-releases/20261217.html</link>
@@ -15,6 +15,14 @@
       <description>La compañía participa en ‘El Árbol de los Sueños’ y en la distribución de regalos destinados a colectivos en situación de vulnerabilidad, combinando sus capacidades logísticas con la participación voluntaria de sus empleados.</description>
       <source url="https://www.logista.com/es/home/media/press-releases.html">Logista</source>
       <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>NACEX colabora con AEDESEO para acercar recursos y apoyo a las personas con esofagitis eosinofílica</title>
+      <link>https://www.logista.com/es/home/media/press-releases/20261215.html</link>
+      <guid isPermaLink="true">https://www.logista.com/es/home/media/press-releases/20261215.html</guid>
+      <description>NACEX facilitará la distribución de materiales informativos y soluciones innovadoras como los NixiKits para acercar apoyo especializado a pacientes pediátricos y profesionales sanitarios en nueve hospitales españoles. La iniciativa de AEDESEO busca ofrecer una atención más integral a las personas con esofagitis eosinofílica y a sus familias a través de servicios de apoyo especializados.</description>
+      <source url="https://www.logista.com/es/home/media/press-releases.html">Logista</source>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Logista alcanza un acuerdo para la adquisición del negocio de transporte aéreo y marítimo de Sesé</title>
@@ -319,14 +327,6 @@
       <description>El espacio, denominado Subirats DC1, se adquiere como pieza clave para el desarrollo de Logista Pharma en la región, al estar en una ubicación estratégica para la cadena de suministro farmacéutica. La nave cuenta con una superficie de más de 23.400 metros cuadrados y se convierte en la mayor plataforma de distribución farmacéutica de un operador logístico en Cataluña.</description>
       <source url="https://www.logista.com/es/home/media/press-releases.html">Logista</source>
       <pubDate>Wed, 18 Mar 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>El Mosca by Logista recibe en sus instalaciones a alumnos de ENAE Business School para acercarles a su modelo operativo logístico</title>
-      <link>https://www.logista.com/es/home/media/press-releases/20260312.html</link>
-      <guid isPermaLink="true">https://www.logista.com/es/home/media/press-releases/20260312.html</guid>
-      <description>Cuarenta estudiantes de los másteres en Logística y Dirección de Operaciones y en Dirección de Agronegocios han visitado las instalaciones de Molina del Segura para conocer de primera mano la operativa de la compañía.</description>
-      <source url="https://www.logista.com/es/home/media/press-releases.html">Logista</source>
-      <pubDate>Thu, 12 Mar 2026 08:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
